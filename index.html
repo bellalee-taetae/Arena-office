@@ -312,6 +312,7 @@
   }
   .dd.urgent{background:#fdecea;color:#cf3b30}
   .dd.mid{background:#fdf4e3;color:#a9772a}
+  .dd.done{background:var(--mint-soft);color:#0a8f69}
   .camp p{margin:7px 0 0;font-size:12px;color:var(--muted);letter-spacing:-.25px;line-height:1.55}
   .camp .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
   .tag{
@@ -574,13 +575,13 @@
         <div class="pv-foot">
           <div style="min-width:0">
             <p class="pv-kicker" id="pvKicker">지휘실 · 오늘의 브리핑</p>
-            <h3 id="pvTitle">12/13 카페 리뷰 2곳, 12/20 마감 3건이에요</h3>
+            <h3 id="pvTitle">12/13 어비스 래빗 리뷰, 12/20 마감 3건이에요</h3>
           </div>
           <button class="pv-close" id="pvClose" aria-label="미리보기 접기">×</button>
         </div>
-        <p class="pv-sub" id="pvSub">진행·선정 8건 · 신청 대기 55건이에요.</p>
+        <p class="pv-sub" id="pvSub">진행·선정 7건 · 신청 대기 55건이에요.</p>
         <div class="pv-stats" id="pvStats"></div>
-        <p class="pv-note" id="pvNote">이번 주는 12/13 카페 리뷰, 다음 주는 12/20 마감 3건이에요.</p>
+        <p class="pv-note" id="pvNote">이번 주는 12/13 어비스 래빗 리뷰, 다음 주는 12/20 마감 3건이에요.</p>
         <button class="pv-link" id="pvLink">
           <span id="pvLinkLabel">전체 보기</span>
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -613,7 +614,7 @@
           </li>
           <li>
             <span class="t-time soon">12/13</span>
-            <div class="t-body"><b>카페 2곳 리뷰 마감</b><span>에스프레소 바시 · 어비스 래빗 · 블로그+방문자 리뷰</span></div>
+            <div class="t-body"><b>어비스 래빗 리뷰 마감</b><span>판교 · 블로그+방문자 리뷰 · 12/11까지 [리플] 예약</span></div>
             <span class="t-tag">마감</span>
           </li>
           <li>
@@ -646,7 +647,7 @@
 
       <div class="sec"><h3>바로 가기</h3><span>파트 4개</span></div>
       <div class="quick">
-        <button data-go="sponsor"><span class="q-l"><span class="q-dot"></span><span>협찬실<small>진행 8 · 신청 대기 55</small></span></span><span aria-hidden="true">→</span></button>
+        <button data-go="sponsor"><span class="q-l"><span class="q-dot"></span><span>협찬실<small>진행 7 · 신청 대기 55</small></span></span><span aria-hidden="true">→</span></button>
         <button data-go="blog"><span class="q-l"><span class="q-dot"></span><span>블로그실<small>구독자 약 100명</small></span></span><span aria-hidden="true">→</span></button>
         <button data-go="review"><span class="q-l"><span class="q-dot"></span><span>리뷰·포인트<small>스타일씨 432C</small></span></span><span aria-hidden="true">→</span></button>
         <button data-go="memo"><span class="q-l"><span class="q-dot"></span><span>메모<small>개인 메모장</small></span></span><span aria-hidden="true">→</span></button>
@@ -657,30 +658,21 @@
     <section class="view" id="view-sponsor" role="tabpanel" aria-labelledby="tab-sponsor">
       <div class="view-head">
         <h2>협찬실</h2>
-        <p>진행·선정 8건 · 신청 대기 55건 · 육아박스 4곳</p>
+        <p>진행·선정 7건 · 신청 대기 55건 · 육아박스 4곳</p>
       </div>
 
       <div class="card hero-dark">
         <span class="eyebrow">Sponsor</span>
-        <h2>12/13 카페 리뷰 2곳,<br>12/20 마감 3건이에요</h2>
-        <p>에스프레소 바시·어비스 래빗은 12/13, 밤부베베·키즈텐·무벅에프는 12/20, 다정한세계·셀렉티드닉스는 12/21이에요. 포프라는 12/30까지 연장됐어요.</p>
+        <h2>12/13 어비스 래빗 리뷰,<br>12/20 마감 3건이에요</h2>
+        <p>어비스 래빗은 12/13, 밤부베베·키즈텐·무벅에프는 12/20, 다정한세계·셀렉티드닉스는 12/21이에요. 포프라는 12/30까지 연장됐고, 에스프레소 바시는 12/08 리뷰 등록을 마쳤어요.</p>
         <div class="row3">
-          <div><b>8</b><span>진행·선정</span></div>
+          <div><b>7</b><span>진행·선정</span></div>
           <div><b>55</b><span>신청 대기</span></div>
           <div><b>4</b><span>육아박스</span></div>
         </div>
       </div>
 
-      <div class="sec"><h3>진행 · 선정</h3><span>8건</span></div>
-
-      <div class="card camp">
-        <div class="camp-top">
-          <h4>에스프레소 바시</h4>
-          <span class="dd mid">D-6</span>
-        </div>
-        <p>리뷰플레이스 · 방문 완료. 삼성중앙역 카페 후기를 포스팅 중이고, 블로그와 네이버 방문자 리뷰를 12/13까지 마무리해요.</p>
-        <div class="meta"><span class="tag good">방문 완료</span><span class="tag">~12/13</span><span class="tag">포스팅 중</span></div>
-      </div>
+      <div class="sec"><h3>진행 · 선정</h3><span>7건</span></div>
 
       <div class="card camp">
         <div class="camp-top">
@@ -747,8 +739,19 @@
 
       <div class="card" style="background:#fbfaf7;box-shadow:none;border:1px dashed #e6e1d8">
         <p style="margin:0;font-size:11.5px;color:#8d8f97;line-height:1.65;letter-spacing:-.25px">
-          마감이 몰린 12/18~12/20은 작성일을 미리 잡아 두고, 12/13 카페 두 곳을 먼저 끝내요.
+          마감이 몰린 12/18~12/20은 작성일을 미리 잡아 두고, 12/13 어비스 래빗을 먼저 끝내요.
         </p>
+      </div>
+
+      <div class="sec"><h3>완료</h3><span>1건</span></div>
+
+      <div class="card camp">
+        <div class="camp-top">
+          <h4>에스프레소 바시</h4>
+          <span class="dd done">완료</span>
+        </div>
+        <p>리뷰플레이스 · 삼성중앙역 카페. 12/04 방문 뒤 블로그 후기를 12/08 리뷰플레이스에 등록 완료했어요.</p>
+        <div class="meta"><span class="tag good">리뷰 등록 완료</span><span class="tag">12/08</span><span class="tag">블로그 후기</span></div>
       </div>
 
       <div class="sec"><h3>결과 대기</h3><span>신청 대기 55건</span></div>
@@ -829,7 +832,7 @@
         </div>
         <div class="note-row">
           <span class="note-ico warn">!</span>
-          <div><b>방금 올린 카페 글은 자정 재확인</b><span>삼성중앙역 카페 에스프레소 바시 · 자정에 색인을 다시 봐요</span></div>
+          <div><b>방금 올린 카페 글은 자정 재확인</b><span>삼성중앙역 카페 에스프레소 바시 · 리뷰 등록은 끝났고 자정에 색인만 다시 봐요</span></div>
         </div>
         <div class="note-row">
           <span class="note-ico warn">−</span>
@@ -852,7 +855,7 @@
 
       <div class="sec"><h3>방금 올린 글</h3><span>자정 확인</span></div>
       <div class="card" style="padding:16px 18px">
-        <div class="t-body"><b>삼성중앙역 카페 에스프레소 바시</b><span>리뷰플레이스 방문 후기 · 자정에 색인을 한 번 더 확인해요</span></div>
+        <div class="t-body"><b>삼성중앙역 카페 에스프레소 바시</b><span>리뷰플레이스 등록 완료 · 자정에 색인을 한 번 더 확인해요</span></div>
       </div>
 
       <div class="sec"><h3>네이버 클립 챌린지</h3><span>12월 1주차</span></div>
@@ -957,7 +960,7 @@
           </li>
           <li>
             <span class="t-time soon">12/13</span>
-            <div class="t-body"><b>카페 2곳 리뷰 마감</b><span>에스프레소 바시 · 어비스 래빗</span></div>
+            <div class="t-body"><b>어비스 래빗 리뷰 마감</b><span>에스프레소 바시는 12/08 등록 완료</span></div>
             <span class="t-tag">마감</span>
           </li>
           <li>
@@ -993,7 +996,7 @@
 
   <footer>
     <b>Arena Office</b> · 태태 맘 전용 대시보드<br>
-    데이터 기준 2026-12-07 23:20 · 쿠키가 정리했어요<br>
+    데이터 기준 2026-12-08 00:55 · 쿠키가 정리했어요<br>
     홈 화면에 추가하면 앱처럼 열 수 있어요
   </footer>
 </div>
@@ -1009,17 +1012,17 @@
     ji: {
       tab:'office', label:'오피스',
       kicker:'지휘실 · 오늘의 브리핑',
-      title:'12/13 카페 리뷰 2곳, 12/20 마감 3건이에요',
-      sub:'진행·선정 8건 · 신청 대기 55건이에요.',
-      stats:[['8','진행·선정'],['55','신청 대기'],['57','이벤트 응모']],
-      note:'이번 주는 12/13 카페 리뷰, 다음 주는 12/20 마감 3건이에요.'
+      title:'12/13 어비스 래빗 리뷰, 12/20 마감 3건이에요',
+      sub:'진행·선정 7건 · 신청 대기 55건이에요.',
+      stats:[['7','진행·선정'],['55','신청 대기'],['57','이벤트 응모']],
+      note:'이번 주는 12/13 어비스 래빗 리뷰, 다음 주는 12/20 마감 3건이에요.'
     },
     hy: {
       tab:'sponsor', label:'협찬실',
-      kicker:'협찬실 · 진행 8',
-      title:'12/13 카페 리뷰, 12/20 마감 3건이에요',
+      kicker:'협찬실 · 진행 7',
+      title:'12/13 어비스 래빗 리뷰, 12/20 마감 3건이에요',
       sub:'신청 대기 55건, 육아박스는 4곳이에요.',
-      stats:[['8','진행·선정'],['55','신청 대기'],['4','육아박스']],
+      stats:[['7','진행·선정'],['55','신청 대기'],['4','육아박스']],
       note:'어비스 래빗은 방문 2일 전 [리플] 예약, 다정한세계는 평일 10:30~14:00, 셀렉티드닉스는 2~3일 전 예약이에요.'
     },
     blog: {
@@ -1028,7 +1031,7 @@
       title:'새 글 3편은 정상 노출, 기존 글은 회복 대기예요',
       sub:'구독자 약 100명 · 게시물 약 20건이에요.',
       stats:[['100','구독자'],['20','게시물'],['3','새 글 노출']],
-      note:'방금 올린 에스프레소 바시 글은 자정에 다시 확인해요.'
+      note:'에스프레소 바시 글은 리뷰 등록을 마쳤고, 자정에 색인만 다시 확인해요.'
     },
     review: {
       tab:'review', label:'리뷰·포인트',
@@ -1051,7 +1054,7 @@
       kicker:'라운지 · 태태 151일',
       title:'12/09 다담박스 신청이 다음 순서예요',
       sub:'12/13 카페 리뷰 · 12/20 마감 3건이에요.',
-      stats:[['151','태태'],['8','진행·선정'],['100','구독자']],
+      stats:[['151','태태'],['7','진행·선정'],['100','구독자']],
       note:'이번 주는 12/13까지 카페 리뷰 2곳만 챙기면 돼요.'
     }
   };
